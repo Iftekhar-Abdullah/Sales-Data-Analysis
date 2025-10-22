@@ -1,0 +1,14 @@
+Total Sale: 27796.5$
+Total transactions: 500
+Average order value: 55.593$
+Unique products: ['laptop' 'desk' 'Unknown' 'monitor' 'headset' 'chair' 'keyboard' 'cable'
+ 'mouse']
+Number of unique products: 9
+Top selling products:
+ Product
+chair     3875.5
+laptop    3806.5
+mouse     3474.0
+cable     3386.0
+desk      3303.0
+Name: Total, dtype: float64
