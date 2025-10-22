@@ -1,0 +1,44 @@
+
+2025-10-22 22:50:41 - INFO - Cleaning started.
+2025-10-22 22:50:41 - INFO - initially missing:
+Customer Name    25
+Product          25
+Quantity         24
+Price            25
+Discount         25
+Total            25
+Date              0
+dtype: int64
+total missing: 149
+2025-10-22 22:50:41 - INFO - finally missing:
+Customer Name      0
+Product            0
+Quantity           3
+Price              6
+Discount           6
+Total              5
+Date               0
+Parsed_date        0
+Parse_date_fail    0
+dtype: int64
+total missing: 20
+2025-10-22 22:50:41 - INFO - fixed values: 129
+2025-10-22 22:50:41 - WARNING - 20 values still missing
+2025-10-22 22:50:41 - INFO - Cleaning done.
+2025-10-22 22:50:41 - INFO - Summarization started: 
+2025-10-22 22:50:41 - INFO - Total sales: 27796.500000
+2025-10-22 22:50:41 - INFO - Total transactions: 500
+2025-10-22 22:50:41 - INFO - Average order value: 55.593000$
+2025-10-22 22:50:41 - INFO - Unique products: ['laptop' 'desk' 'Unknown' 'monitor' 'headset' 'chair' 'keyboard' 'cable'
+ 'mouse']
+2025-10-22 22:50:41 - INFO - Number of unique products: 9
+2025-10-22 22:50:41 - INFO - Top selling products:
+ Product
+chair     3875.5
+laptop    3806.5
+mouse     3474.0
+cable     3386.0
+desk      3303.0
+Name: Total, dtype: float64
+2025-10-22 22:50:41 - INFO - Visualization started.
+2025-10-22 22:50:41 - INFO - Visualization saved.

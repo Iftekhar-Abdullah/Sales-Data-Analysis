@@ -168,8 +168,8 @@ def clean_csv(input_file, output):
     missing_f_count = df.isna().sum().sum()
 
 
-    lg.info("initially missing:\n%d\ntotal missing: %d", missing_i, missing_i_count)
-    lg.info("finally missing:\n%d\ntotal missing: %d", missing_f, missing_f_count)
+    lg.info("initially missing:\n%s\ntotal missing: %s", missing_i, missing_i_count)
+    lg.info("finally missing:\n%s\ntotal missing: %s", missing_f, missing_f_count)
     
 
     print(f"initially missing:\n{missing_i}\ntotal missing: {missing_i_count}")
