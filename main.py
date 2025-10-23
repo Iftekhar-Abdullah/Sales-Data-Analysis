@@ -21,17 +21,17 @@ df = pd.read_csv(output_file)
 
 lg.info("Summarization started: ")
 
-total = df["Total"].sum()
-lg.info("Total sales: %f", total)
-print(f"Total Sale: {total}$")
+total_sales = df["Total"].sum()
+lg.info("Total sales: %f", total_sales)
+print(f"Total Sale: {total_sales:.2f}$")
 
 transaction_number = len(df["Total"])
 lg.info("Total transactions: %d", transaction_number)
 print(f"Total transactions: {transaction_number}")
 
-average_order_value = total / transaction_number
+average_order_value = total_sales / transaction_number
 lg.info("Average order value: %f$", average_order_value)
-print(f"Average order value: {average_order_value}$")
+print(f"Average order value: {average_order_value:.2f}$")
 
 unique_products = df["Product"].unique()
 lg.info("Unique products: %s", unique_products)
@@ -45,7 +45,7 @@ print(f"Top selling products:\n {product_total.head(5)}")
 
 
 with open("outputs/summary.txt", "w", encoding="utf-8") as f:
-    f.write(f"Total Sale: {total}$\n")
+    f.write(f"Total Sale: {total_sales}$\n")
     f.write(f"Total transactions: {transaction_number}\n")
     f.write(f"Average order value: {average_order_value}$\n")
     f.write(f"Unique products: {unique_products}\n")
@@ -84,7 +84,19 @@ plt.grid(axis="y", linestyle="dashed", alpha=0.8)
 
 lg.info("Visualization started.")
 
-plt.savefig("outputs/chart.png")
+plt.savefig("outputs/sales_by_product.png")
+
+plt.show()
+
+df["Parsed_date"] = pd.to_datetime(df["Parsed_date"], errors="coerce")
+monthly_sales = df.groupby(df["Parsed_date"].dt.to_period("M"))["Total"].sum()
+monthly_sales.index = monthly_sales.index.to_timestamp()
+monthly_sales.plot(marker=".", markersize=10, figsize=(10,5), title="Sales by month")
+
+plt.ylabel("Total Sales ($)")
+plt.xlabel("Month")
+plt.tight_layout()
+plt.savefig("outputs/sales_by_month.png")
 
 lg.info("Visualization saved.")
 

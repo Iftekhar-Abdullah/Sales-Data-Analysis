@@ -25,6 +25,9 @@ Sales analysis/
 │
 ├── mess_up_sales.py # Utility to create intentionally messy datasets
 │
+├── notebook/
+│ └── sales_eda.ipynb
+│
 ├── data/
 │ ├── raw_sales/ # Original messy data (input)
 │ └── cleaned_sales/ # Cleaned output data

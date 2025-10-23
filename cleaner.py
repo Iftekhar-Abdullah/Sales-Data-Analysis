@@ -129,6 +129,7 @@ def date_fixer(df):
     
     mask = df["Parsed_date"].isna() & df["Date"].notna()
     df.loc[mask, "Parsed_date"] = df.loc[mask, "Date"].apply(lambda x: parser.parse(x, fuzzy=True) if isinstance(x, str) else pd.NaT)
+    df["Parsed_date"] = pd.to_datetime(df["Parsed_date"], errors="coerce")
 
     return df
 

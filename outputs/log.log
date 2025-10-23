@@ -1,6 +1,6 @@
 
-2025-10-22 22:50:41 - INFO - Cleaning started.
-2025-10-22 22:50:41 - INFO - initially missing:
+2025-10-23 16:43:36 - INFO - Cleaning started.
+2025-10-23 16:43:36 - INFO - initially missing:
 Customer Name    25
 Product          25
 Quantity         24
@@ -10,7 +10,7 @@ Total            25
 Date              0
 dtype: int64
 total missing: 149
-2025-10-22 22:50:41 - INFO - finally missing:
+2025-10-23 16:43:36 - INFO - finally missing:
 Customer Name      0
 Product            0
 Quantity           3
@@ -22,17 +22,17 @@ Parsed_date        0
 Parse_date_fail    0
 dtype: int64
 total missing: 20
-2025-10-22 22:50:41 - INFO - fixed values: 129
-2025-10-22 22:50:41 - WARNING - 20 values still missing
-2025-10-22 22:50:41 - INFO - Cleaning done.
-2025-10-22 22:50:41 - INFO - Summarization started: 
-2025-10-22 22:50:41 - INFO - Total sales: 27796.500000
-2025-10-22 22:50:41 - INFO - Total transactions: 500
-2025-10-22 22:50:41 - INFO - Average order value: 55.593000$
-2025-10-22 22:50:41 - INFO - Unique products: ['laptop' 'desk' 'Unknown' 'monitor' 'headset' 'chair' 'keyboard' 'cable'
+2025-10-23 16:43:36 - INFO - fixed values: 129
+2025-10-23 16:43:36 - WARNING - 20 values still missing
+2025-10-23 16:43:36 - INFO - Cleaning done.
+2025-10-23 16:43:36 - INFO - Summarization started: 
+2025-10-23 16:43:36 - INFO - Total sales: 27796.500000
+2025-10-23 16:43:36 - INFO - Total transactions: 500
+2025-10-23 16:43:36 - INFO - Average order value: 55.593000$
+2025-10-23 16:43:36 - INFO - Unique products: ['laptop' 'desk' 'Unknown' 'monitor' 'headset' 'chair' 'keyboard' 'cable'
  'mouse']
-2025-10-22 22:50:41 - INFO - Number of unique products: 9
-2025-10-22 22:50:41 - INFO - Top selling products:
+2025-10-23 16:43:36 - INFO - Number of unique products: 9
+2025-10-23 16:43:36 - INFO - Top selling products:
  Product
 chair     3875.5
 laptop    3806.5
@@ -40,5 +40,5 @@ mouse     3474.0
 cable     3386.0
 desk      3303.0
 Name: Total, dtype: float64
-2025-10-22 22:50:41 - INFO - Visualization started.
-2025-10-22 22:50:41 - INFO - Visualization saved.
+2025-10-23 16:43:37 - INFO - Visualization started.
+2025-10-23 16:43:40 - INFO - Visualization saved.
